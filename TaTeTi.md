@@ -15,5 +15,7 @@ Las acciones son las posiciones donde se puede jugar, es decir, que no están oc
 
 #### ¿Qué tan bueno es un estado?
 Hago la suma de:
-* La cantidad de veces que gana la IA o esta por ganar.
-* Menos la cantidad de veces que ganar o esta por ganar el jugador.
+* La cantidad de veces que gana o esta por ganar la IA.
+* Menos la cantidad de veces que gana o esta por ganar el jugador.
+¿Cómo sabemos cuando alguien va a ganar o gana?
+En el tablero se anota un 1 en las posiciones donde juega la IA y un -1 donde juega el Usuario.
