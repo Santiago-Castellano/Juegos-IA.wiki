@@ -18,4 +18,4 @@ Hago la suma de:
 * La cantidad de veces que gana o esta por ganar la IA.
 * Menos la cantidad de veces que gana o esta por ganar el jugador.
 ##### ¿Cómo sabemos cuando alguien va a ganar o gana?
-En el tablero se anota un 1 en las posiciones donde juega la IA y un -1 donde juega el Usuario.
+En el tablero se anota un 1 en las posiciones donde juega la IA y un -1 donde juega el Usuario. Entonces haciendo la suma de las combinaciones que dan TaTeTi sabemos que si la suma da 3 o -3 alguien gano y si da 2 o -2 puede ser que alguien gane la próxima ronda.
