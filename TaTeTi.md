@@ -9,6 +9,9 @@ El estado esta compuesto por una tupla:
 * Posición donde se va a jugar.
 * Como se encuentra el tablero.
 
+##### Estado inicial
+(0,0),((0,0,0),(0,0,0),(0,0,0))
+
 
 #### Acciones
 Las acciones son las posiciones donde se puede jugar, es decir, que no están ocupadas.
