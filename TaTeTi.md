@@ -3,7 +3,7 @@
 ## [Solución](https://github.com/Santiago-Castellano/Juegos-IA/blob/master/tateti.py)
 
 ### Explicación
-En cada ronda se corre un algoritmo de Hill Climbing para obtener la mejor jugada que se puede hacer. 
+En cada ronda se corre un algoritmo de Hill Climbing para obtener una buena jugada que se pueda hacer. 
 #### Estado
 El estado esta compuesto por una tupla:
 * Posición donde se va a jugar.
