@@ -13,3 +13,4 @@ El estado esta compuesto por una tupla:
 Las acciones son las posiciones donde se puede jugar, es decir, que no están ocupadas.
 
 #### ¿Qué tan bueno es un estado?
+Hago la suma de cuantas veces estoy por ganar menos la cantidad de veces que me esta por ganar
