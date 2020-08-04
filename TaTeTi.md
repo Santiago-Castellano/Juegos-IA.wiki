@@ -10,13 +10,16 @@ El estado esta compuesto por una tupla:
 * Como se encuentra el tablero.
 
 ##### Estado inicial
-| Posicion de la jugada | Tablero |
+| Posición de la jugada | Tablero |
 |-----------------------|---------|
 | (x,y) | ((0,0,0),(0,0,0),(0,0,0)) |
 
 
 #### Acciones
 Las acciones son las posiciones donde se puede jugar, es decir, que no están ocupadas.
+
+#### ¿Qué implica aplicar una acción?
+Al aplicar una acción se cambia la Posición de la jugada del estado por la de la acción.
 
 #### ¿Qué tan bueno es un estado?
 Hago la suma de:
