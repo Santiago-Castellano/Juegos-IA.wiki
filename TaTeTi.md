@@ -11,6 +11,7 @@ El estado esta compuesto por una tupla:
 
 ##### Estado inicial
 | Posicion de la siguiente jugada | Tablero |
+|--------|---|
 | (0,0) | ((0,0,0),(0,0,0),(0,0,0)) |
 
 
