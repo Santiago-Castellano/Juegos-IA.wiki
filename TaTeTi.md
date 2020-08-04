@@ -6,12 +6,12 @@
 En cada ronda se corre un algoritmo de Hill Climbing para obtener la jugada de la IA. 
 #### Estado
 El estado esta compuesto por una tupla:
-* Posición donde se va a jugar, se inicializa de manera aleatoria con las posiciones disponibles en cada ronda.
+* Posición de la jugada, se inicializa de manera aleatoria con las posiciones disponibles en cada ronda.
 * Como se encuentra el tablero.
 
 ##### Estado inicial
-| Posicion de la siguiente jugada | Tablero |
-|--------|---|
+| Posicion de la jugada | Tablero |
+|-----------------------|---------|
 | (x,y) | ((0,0,0),(0,0,0),(0,0,0)) |
 
 
