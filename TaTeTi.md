@@ -14,6 +14,8 @@ El estado esta compuesto por una tupla:
 |-----------------------|---------|
 | (x,y) | ((0,0,0),(0,0,0),(0,0,0)) |
 
+El tablero se va actualizando en cada ronda de juego.
+
 
 #### Acciones
 Las acciones son las posiciones donde se puede jugar, es decir, que no están ocupadas.
