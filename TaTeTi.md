@@ -10,7 +10,7 @@ El estado esta compuesto por una tupla:
 * Como se encuentra el tablero.
 
 ##### Estado inicial
-|Posicion de la siguiente jugada | Tablero |
+| Posicion de la siguiente jugada | Tablero |
 | (0,0) | ((0,0,0),(0,0,0),(0,0,0)) |
 
 
