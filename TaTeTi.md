@@ -5,6 +5,9 @@
 ### Explicación 
 #### Estado
 El estado esta compuesto por una tupla:
-* Posición donde se va a jugar
+* Posición donde se va a jugar.
 * Como se encuentra el tablero.
 
+
+#### Acciones
+Las acciones son las posiciones donde se puede jugar, es decir, que no están ocupadas.
