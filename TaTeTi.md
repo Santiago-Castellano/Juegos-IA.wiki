@@ -30,4 +30,4 @@ Primero obtengo la suma de las posiciones que podrían dar ta-te-ti en la acció
 ##### ¿Cómo sabemos cuando alguien va a ganar o gana?
 En el tablero se anota un 1 en las posiciones donde juega la IA y un -1 donde juega el Usuario. Entonces haciendo la suma de las combinaciones que dan TaTeTi sabemos que si la suma da 3 o -3 alguien gano y si da 2 o -2 puede ser que alguien gane en la próxima ronda.
 
-##Ejemplo:
+## Ejemplo:
