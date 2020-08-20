@@ -1,6 +1,6 @@
 # Ta-Te-Ti
 
-## [Solución](https://github.com/Santiago-Castellano/Juegos-IA/blob/master/tateti.py)
+## [Solución](https://github.com/Santiago-Castellano/Juegos-IA/blob/master/IA/tateti.py)
 
 ### Explicación
 En cada ronda se corre un algoritmo de Hill Climbing para obtener la jugada de la IA. 
