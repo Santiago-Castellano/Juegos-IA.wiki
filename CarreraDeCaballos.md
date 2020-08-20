@@ -1,0 +1,1 @@
+### [Explicacion del juego](https://www.ajedrezparalaconvivencia.edu.uy/preajedrez/caballos-glotones/)
